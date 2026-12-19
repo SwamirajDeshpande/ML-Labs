@@ -36,6 +36,7 @@ The repository covers fundamental Machine Learning concepts, algorithms, data pr
 
 - Jupyter Notebook (`.ipynb`) files containing practical implementations.
 - Boston Housing dataset (`.csv`).
+- Heart Disease dataset (`.csv`).
 - Machine Learning experiments and implementations.
 
 ## 🎯 Objective
